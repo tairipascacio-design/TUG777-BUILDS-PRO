@@ -1,0 +1,6 @@
+{
+  "name": "TUG777",
+  "description": "TUG777 Platform Apps — Creación, orquestación IA, compilación firmada Web y Android (.APK / .AAB) y distribución directa.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

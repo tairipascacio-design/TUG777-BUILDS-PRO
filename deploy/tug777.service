@@ -1,0 +1,18 @@
+[Unit]
+Description=TUG777 Platform Apps Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/tug777-standalone/app
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+Environment=JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+Environment=ANDROID_HOME=/opt/android-sdk
+Environment=ANDROID_SDK_ROOT=/opt/android-sdk
+EnvironmentFile=/opt/tug777-standalone/app/.env
+
+[Install]
+WantedBy=multi-user.target
